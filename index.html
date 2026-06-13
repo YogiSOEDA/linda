@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Untuk Kamu Linda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section id="introCard" class="intro-card">
+        <p class="eyebrow">Pemanasan manis dulu</p>
+        <h1 class="intro-title">Tangkap 3 hati buat buka pertanyaan rahasia</h1>
+        <p class="lead intro-lead">
+          Biar nggak terlalu tegang, ada game kecil dulu. Klik hati yang suka kabur ini sampai tiga kali,
+          nanti aku kasih pertanyaan utamanya.
+        </p>
+
+        <div class="game-panel">
+          <div class="game-status">
+            <p id="scoreLabel" class="score-pill">0 / 3 hati tertangkap</p>
+            <p class="score-tip">Kalau dia kabur, tangkap lagi secepat mungkin.</p>
+          </div>
+
+          <div id="gameArea" class="game-area">
+            <div id="celebrationLayer" class="celebration-layer" aria-hidden="true">
+              <p id="celebrationBanner" class="celebration-banner">Yeay, hati kamu kebuka juga.</p>
+            </div>
+            <button id="heartButton" class="heart-button" type="button" aria-label="Tangkap hati">
+              &hearts;
+            </button>
+          </div>
+        </div>
+
+        <p id="gameMessage" class="feedback" aria-live="polite">
+          Oke, satu misi kecil: tangkap dulu tiga hati itu.
+        </p>
+
+        <button id="skipIntroButton" class="secondary skip-button" type="hidden" hidden>
+          Langsung ke pertanyaan
+        </button>
+      </section>
+
+      <section id="inviteCard" class="invite-card is-hidden" hidden>
+        <p class="eyebrow">Satu pertanyaan kecil</p>
+        <h1>Linda Eka Dewi, maukah kamu jadi pacar aku?</h1>
+        <p class="lead">
+          Aku nggak janji jadi yang paling sempurna, tapi aku mau jadi orang yang paling serius buat
+          bikin kamu bahagia, dengerin cerita kamu, dan jalan bareng sama kamu.
+        </p>
+        <p class="caption">
+          Pilih jawaban yang paling jujur ya. Setelah diklik, WhatsApp akan terbuka dengan pesan yang
+          sudah disiapkan.
+        </p>
+
+        <div class="actions">
+          <button id="yesButton" type="button">Ya, aku mau</button>
+          <button id="noButton" class="secondary" type="button">Maaf, belum bisa</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite">
+          Apa pun jawaban kamu, aku tetap menghargainya.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
